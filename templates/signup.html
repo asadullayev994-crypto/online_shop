@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sign Up</title>
+</head>
+<body>
+
+<h2>Ro'yxatdan o'tish</h2>
+
+<form method="post">
+    {% csrf_token %}
+    
+    <label>Ism:</label><br>
+    {{ form.full_name }}<br><br>
+
+    <label>Email:</label><br>
+    {{ form.email }}<br><br>
+
+    <label>Parol:</label><br>
+    {{ form.password }}<br><br>
+
+    <button type="submit">Sign up</button>
+</form>
+
+<p>Akkaunting bormi? <a href="/accounts/login/">Login</a></p>
+
+</body>
+</html>
